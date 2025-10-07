@@ -1,0 +1,9 @@
+CREATE TABLE books( 
+  id SERIAL PRIMARY KEY, 
+  title VARCHAR(255) NOT NULL UNIQUE, 
+  description TEXT NOT NULL, 
+  author VARCHAR(255) NOT NULL, 
+  link VARCHAR(500) NOT NULL, 
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, 
+  category_id INTEGER NOT NULL REFERENCES categories(id) 
+);
