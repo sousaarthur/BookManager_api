@@ -7,5 +7,5 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import com.sousaarthur.BookManager.entity.Book;
 
 public interface BookRepository extends JpaRepository<Book, Long> {
-  Page<Book> findAll(Pageable pagination);
+ Page<Book> findByActivedTrue(Pageable pageable);
 }
